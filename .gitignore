@@ -1,0 +1,24 @@
+# 仮想環境・キャッシュ
+.venv/
+venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+
+# 個人設定・API キー（絶対にコミットしない）
+settings.json
+*.key
+.env
+.env.*
+
+# 作業中ファイル・テスト用動画
+*.mp4
+*.mkv
+*.m2ts
+*.ts
+*.wav
+*.srt
+.DS_Store
+Thumbs.db
